@@ -1,0 +1,230 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 57px;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin-bottom: 20px;
+    z-index: 100;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(222, 222, 222);
+}
+
+.left-section {
+    height: 24px;
+    width: 162px;
+    display: flex;
+    align-items: center;
+}
+
+.hamburger-icon {
+    height: 24px;
+    width: 24px;
+    margin-right: 24px;
+    margin-left: 24px;
+}
+
+.hamburger-icon:hover {
+    cursor: pointer;
+}
+
+.youtube-icon {
+    height: 20px;
+    width: 90px;
+}
+
+.youtube-icon:hover {
+    cursor: pointer;
+}
+
+.search-bar,
+ .middle-section,
+  .search-button,
+   .voice-search-button {
+    height: 40px;
+}
+
+.middle-section {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    margin-left: 60px;
+    max-width: 470px;
+    height: 40px;
+}
+
+.search-bar {
+    flex: 1;
+    width: 0;
+    background-color: white;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    border-width: 1px;
+    border-style: solid;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-right: none;
+    border-color: rgb(188, 185, 185);
+    padding-left: 10px;
+    padding-right: 2px;
+    height: 36px;
+}
+
+.search-button {
+    width: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 1px;
+    padding-right: 6px;
+    border-width: 1px;
+    border-style: solid;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-color: rgb(188, 185, 185);
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.search-bar::placeholder {
+    font-family: Roboto, Arial;
+    font-size: 16px;
+}
+
+.search-icon {
+    height: 24px;
+    width: 24px;
+}
+
+.search-button:hover {
+    cursor: pointer;
+}
+
+.voice-search-button {
+    width: 40px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.voice-search-button:hover {
+    cursor: pointer;
+}
+
+.voice-icon {
+    height: 24px;
+    width: 24px;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 32px;
+    width: 182px;
+    flex-shrink: 0;
+    margin-left: 29px;
+    margin-right: 24px;
+}
+
+.upload {
+    height: 24px;
+    width: 24px;
+}
+
+.upload:hover {
+    cursor: pointer;
+}
+
+.yt-apps-icon  {
+    height: 24px;
+    width: 24px;
+}
+
+.yt-apps-icon:hover {
+    cursor: pointer;
+}
+
+.notifications {
+    height: 24px;
+    width: 24px;
+}
+
+.notifications:hover {
+    cursor: pointer;
+}
+
+.user-profile-pic {
+    height: 32px;
+    width: 32px;
+}
+
+.user-profile-pic:hover {
+    cursor: pointer;
+}
+
+.notifications-section {
+    position: relative;
+    margin: 0;
+}
+
+.notifications-count {
+    background-color: rgb(201, 0, 0);
+    font-family: Roboto, Arial;
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    padding-right: 4px;
+    padding-left: 4px;
+    border-radius: 50%;
+    border-color: white;
+    border-width: 1px;
+    border-style: solid;
+    top: -2px;
+    right: -2px;
+}
+
+.search-button,
+.voice-search-button,
+.tooltip-container-1,
+.tooltip-container-2,
+.notifications-section {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-button .tooltip,
+.voice-search-button .tooltip,
+.tooltip-container-1 .tooltip,
+.tooltip-container-2 .tooltip,
+.notifications-section .tooltip {
+    position: absolute;
+    background-color: grey;
+    color: white;
+    font-size: 14px;
+    padding: 4px 8px;
+    border-radius: 2px;
+    bottom: -30px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+}
+
+.search-button:hover .tooltip,
+.voice-search-button:hover .tooltip,
+.tooltip-container-1:hover .tooltip,
+.tooltip-container-2:hover .tooltip,
+.notifications-section:hover .tooltip {
+    opacity: 1;
+}

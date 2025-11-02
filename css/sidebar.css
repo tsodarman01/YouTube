@@ -1,0 +1,70 @@
+.sidebar {
+    background-color: white;
+    color: black;
+    font-family: Roboto, Arial;
+    position: fixed;
+    top: 56px;
+    bottom: 0;
+    left: 0;
+    width: 72px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 4px;
+    z-index: 200;
+}
+
+.home-page, .explore-page, .subscription-page, .originals-page, .music-page, .library-page {
+    height: 74px;
+    width: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.home-page:hover, .explore-page:hover, .subscription-page:hover, .originals-page:hover, .music-page:hover, .library-page:hover {
+    cursor: pointer;
+    background-color: rgb(236, 236, 236);
+}
+
+.home-icon {
+    height: 24px;
+    width: 24px;
+    margin-bottom: 6.5px;
+}
+
+.explore-icon {
+    height: 24px;
+    width: 24px;
+    margin-bottom: 6.5px;
+}
+
+.subscription {
+    height: 24px;
+    width: 24px;
+    margin-bottom: 6.5px;
+}
+
+.originals-icon {
+    height: 24px;
+    width: 24px;
+    margin-bottom: 6.5px;
+}
+
+.yt-music-icon {
+    height: 24px;
+    width: 24px;
+    margin-bottom: 6.5px;
+}
+
+.library-icon {
+    height: 24px;
+    width: 24px;
+    margin-bottom: 6.5px;
+}
+
+.section-name {
+    font-size: 10px;
+    font-family: Roboto, Arial;
+}

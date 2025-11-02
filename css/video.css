@@ -1,0 +1,96 @@
+ .grid-practice {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 40px;
+}
+
+.video-thumbnail {
+    width: 100%;
+}
+
+.video-info {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.profile-img {
+    width: 36px;
+    height: 36px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.video-title {
+    margin-top: 0;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    line-height: 20px;
+}
+
+.video-author {
+    cursor: pointer;
+}
+
+.video-author,
+ .extras,
+ .channel-link {
+    font-size: small;
+    color: rgb(96, 96, 96);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    text-decoration: none;
+}
+
+.extras {
+    margin-top: 4px;
+    margin-bottom: 12px;
+}
+
+.thumbnail {
+    position: relative;
+    cursor: pointer;
+}
+
+.video-duration {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: black;
+    color: white;
+    font-family: Robot, Arial;
+    font-size: 12px;
+    font-weight: bold;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-right: 4px;
+    padding-left: 4px;
+    border: none;
+    border-radius: 2px;
+    margin: 5px;
+}
+
+.video-link {
+    text-decoration: none;
+    color: black;
+}
+
+@media (min-width: 1360px) {
+    .grid-practice {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 1080px) {
+    .grid-practice {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 780px) {
+    .grid-practice {
+        grid-template-columns: 1fr 1fr;
+    }
+}
